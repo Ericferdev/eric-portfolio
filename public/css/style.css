@@ -1,20 +1,25 @@
 :root{
-  --bg:#F5F4F7;--panel:#FFFFFF;--line:#E0DEE9;--tx:#16162B;--mut:#62627E;
-  --k:#5640E0;--s:#0E8A5F;--f:#1A62D1;--c:#8B8DA8;--n:#C2501B;--gold:#B07F0A;--hl:#ECE9FB;
+  --bg:#07080D;--panel:#0E1018;--line:#20232D;--tx:#F0F3F8;--mut:#9CA3B5;
+  --k:#B2A4FF;--s:#69E2B1;--f:#81B8FF;--c:#70788C;--n:#FFB27D;--gold:#F3CC62;--hl:#181B27;
   --mono:"JetBrains Mono",ui-monospace,"SF Mono",Menlo,Consolas,monospace;
   --disp:"Space Grotesk","Segoe UI",system-ui,sans-serif;
   --sans:"Inter","Segoe UI",system-ui,-apple-system,sans-serif;
-  --shadow:0 30px 60px -36px rgba(60,40,160,.38);
+  --shadow:0 30px 60px -36px rgba(0,0,0,.9);
   box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
-  color-scheme:light;
+  color-scheme:dark;
+}
+:root[data-theme="light"]{
+  --bg:#F5F4F7;--panel:#FFFFFF;--line:#E0DEE9;--tx:#16162B;--mut:#62627E;
+  --k:#5640E0;--s:#0E8A5F;--f:#1A62D1;--c:#8B8DA8;--n:#C2501B;--gold:#B07F0A;--hl:#ECE9FB;
+  --shadow:0 30px 60px -36px rgba(60,40,160,.38);color-scheme:light
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --bg:#0D0E1B;--panel:#151731;--line:#272A4D;--tx:#E8EAF8;--mut:#9094BD;
-  --k:#A99BFF;--s:#6EE7B7;--f:#7CB7FF;--c:#6A6F9A;--n:#FFAA70;--gold:#F2C14E;--hl:#1F2245;
+  --bg:#07080D;--panel:#0E1018;--line:#20232D;--tx:#F0F3F8;--mut:#9CA3B5;
+  --k:#B2A4FF;--s:#69E2B1;--f:#81B8FF;--c:#70788C;--n:#FFB27D;--gold:#F3CC62;--hl:#181B27;
   --shadow:0 30px 60px -36px rgba(0,0,0,.8);color-scheme:dark}}
 :root[data-theme="dark"]{
-  --bg:#0D0E1B;--panel:#151731;--line:#272A4D;--tx:#E8EAF8;--mut:#9094BD;
-  --k:#A99BFF;--s:#6EE7B7;--f:#7CB7FF;--c:#6A6F9A;--n:#FFAA70;--gold:#F2C14E;--hl:#1F2245;
+  --bg:#07080D;--panel:#0E1018;--line:#20232D;--tx:#F0F3F8;--mut:#9CA3B5;
+  --k:#B2A4FF;--s:#69E2B1;--f:#81B8FF;--c:#70788C;--n:#FFB27D;--gold:#F3CC62;--hl:#181B27;
   --shadow:0 30px 60px -36px rgba(0,0,0,.8);color-scheme:dark}
 html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
 *{box-sizing:border-box;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
@@ -119,3 +124,4 @@ footer a{color:var(--mut);text-decoration:underline}
   .certs li{grid-template-columns:44px 1fr}.certs em{grid-column:2;justify-self:start}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.cur,.pros .star{animation:none}.btn,.proj{transition:none}.btn:hover,.proj:hover{transform:none}}
+
