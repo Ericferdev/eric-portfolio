@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="description" content="Portfólio de Eric Fernando: desenvolvedor full stack em formação e criador da Prospect.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Eric Fernando, desenvolvedor full stack em formação e criador da Prospect</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23F5C451' d='M12 1l3.1 7.3L23 9.2l-6 5.2 1.8 7.8L12 18l-6.8 4.2L7 14.4 1 9.2l7.9-.9z'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#12142A">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Eric Fernando, desenvolvedor full stack em formação">
+<meta property="og:description" content="Portfólio de Eric Fernando: projetos, stack, certificados e a Prospect.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app">
+<aside>
+  <div class="brand">eric<i>.dev</i></div>
+  <div class="tree">explorer / portfolio</div>
+  <nav id="nav">
+    <a href="#topo" class="on"><span>▸</span> sobre.ts</a>
+    <a href="#projetos"><span>▸</span> projetos.json</a>
+    <a href="#prospect"><span>▸</span> prospect.config.ts</a>
+    <a href="#stack"><span>▸</span> stack.ts</a>
+    <a href="#trajetoria"><span>▸</span> git.log</a>
+    <a href="#contato"><span>▸</span> contato.md</a>
+  </nav>
+  <div class="where"><i></i>Valparaíso de Goiás, BR</div>
+  <button class="theme" id="theme" type="button" aria-label="Alternar tema claro e escuro">tema: auto</button>
+</aside>
+
+<main>
+<section id="topo" class="hero">
+  <div class="hero-text">
+  <h1><span id="typed">Eric Fernando</span><span class="cur" aria-hidden="true"></span></h1>
+  <p class="lead"><strong>Desenvolvedor full stack em formação.</strong> Construo minha base em desenvolvimento web e aprimoro o aprendizado em projetos práticos. Quero evoluir na criação de aplicações completas e entender como os componentes se conectam. Estudo na Escola do Futuro e tenho interesse em APIs e cibersegurança.</p>
+  <div class="btns"><a class="btn p" href="#projetos">ver projetos()</a><a class="btn" href="#contato">falar comigo()</a></div>
+  </div>
+  <div class="hero-code">
+  <span class="tab">sobre.ts</span>
+  <div class="code">
+    <span class="l"><span class="c">// bem-vindo ao meu portfólio</span></span>
+    <span class="l"><span class="k">import</span> { <span class="f">Prospect</span> } <span class="k">from</span> <span class="s">"./prospect"</span>;</span>
+    <span class="l"> </span>
+    <span class="l"><span class="k">const</span> <span class="f">eric</span> = {</span>
+    <span class="l">  nome: <span class="s">"Eric Fernando"</span>,</span>
+    <span class="l">  funcao: <span class="s">"Desenvolvedor Full Stack em formação"</span>,</span>
+    <span class="l">  local: <span class="s">"Valparaíso de Goiás, Brasil"</span>,</span>
+    <span class="l">  empresa: <span class="f">Prospect</span>,</span>
+    <span class="l">};</span>
+  </div>
+  </div>
+</section>
+
+<section id="projetos">
+  <h2 class="sec">Trabalhos</h2>
+  <p class="sub">Um projeto em destaque por enquanto. Os próximos chegam em breve.</p>
+  <span class="tab">projetos.json</span>
+  <div class="code">
+    <span class="l"><span class="c">// projetos reais, com link para abrir e código</span></span>
+    <span class="l">{ <span class="s">"total"</span>: <span class="n">1</span>, <span class="s">"status"</span>: <span class="s">"mais projetos em breve"</span> }</span>
+  </div>
+  <div class="grid">
+    <article class="proj">
+      <h3>API da Champions League</h3>
+      <p>Projeto do bootcamp da DIO: recriei uma API da Champions League com Node.js e Express.</p>
+      <div class="chips"><b>Node.js</b><b>Express</b><b>2026</b></div>
+      <p><a href="https://github.com/Ericferdev" target="_blank" rel="noopener">ver no GitHub</a></p>
+    </article>
+    <article class="proj todo" hidden>
+      <h3>[Nome do projeto 2]</h3>
+      <p>[Descreva o que é, para quem serve e o que ele faz.]</p>
+      <div class="chips"><b>Tecnologia</b><b>Tecnologia</b><b>2026</b></div>
+      <p><a href="#">abrir demonstração</a> &nbsp; <a href="#">ver código</a></p>
+    </article>
+    <article class="proj todo" hidden>
+      <h3>[Nome do projeto 3]</h3>
+      <p>[Descreva o que é, para quem serve e o que ele faz.]</p>
+      <div class="chips"><b>Tecnologia</b><b>Tecnologia</b><b>2026</b></div>
+      <p><a href="#">abrir demonstração</a> &nbsp; <a href="#">ver código</a></p>
+    </article>
+  </div>
+</section>
+
+<section id="prospect">
+  <span class="tab">prospect.config.ts</span>
+  <div class="pros">
+    <svg class="star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1l3.1 7.3L23 9.2l-6 5.2 1.8 7.8L12 18l-6.8 4.2L7 14.4 1 9.2l7.9-.9z"/></svg>
+    <h2>PROSPECT</h2>
+    <p class="tag">Sua estrela brilhando como nunca antes.</p>
+    <p style="max-width:64ch">A Prospect é a minha empresa: tecnologia, desenvolvimento e marketing para negócios que querem crescer no digital.</p>
+    <p style="max-width:64ch;color:var(--mut)">Ajudamos quem quer tirar a empresa do papel, do primeiro passo até a presença online funcionando.</p>
+    <ul>
+      <li>Sites</li><li>Landing pages</li><li>Sistemas e soluções digitais</li>
+      <li>Identidade visual</li><li>Marketing e anúncios</li><li>Estratégia de crescimento</li>
+    </ul>
+    <div class="btns">
+      <a class="btn p" style="background:var(--gold);border-color:var(--gold);color:var(--panel)" href="https://prospect-site-tan.vercel.app" target="_blank" rel="noopener">conhecer a Prospect</a>
+      <a class="btn" style="color:var(--gold);border-color:var(--gold)" href="#">ver o código do site</a>
+    </div>
+  </div>
+</section>
+
+<section id="stack">
+  <h2 class="sec">Stack</h2>
+  <p class="sub">O que estudo e uso, camada por camada.</p>
+  <span class="tab">stack.ts</span>
+  <div class="code">
+    <span class="l"><span class="k">export const</span> <span class="f">stack</span> = {</span>
+    <span class="l">  interface: [<span class="s">"JavaScript"</span>, <span class="s">"TypeScript"</span>, <span class="s">"HTML"</span>, <span class="s">"CSS"</span>],</span>
+    <span class="l">  api: [<span class="s">"APIs (em estudo)"</span>],</span>
+    <span class="l">  dados: [<span class="s">"Git"</span>, <span class="s">"GitHub"</span>],</span>
+    <span class="l">  seguranca: [<span class="s">"cibersegurança (em estudo)"</span>],</span>
+    <span class="l">};</span>
+    <span class="l"><span class="c">// próximo passo: cibersegurança e novos cursos</span></span>
+  </div>
+</section>
+
+<section id="trajetoria">
+  <h2 class="sec">Trajetória</h2>
+  <p class="sub">As datas vêm dos meus certificados.</p>
+  <span class="tab">git.log</span>
+  <div class="code log">
+    <span class="l"><span class="hash">a1b2c3d</span> <span class="c">(HEAD)</span> agora: explorando APIs e cibersegurança</span>
+    <span class="l"><span class="hash">e4f5a6b</span> em andamento: formação na Escola do Futuro</span>
+    <span class="l"><span class="hash">c7d8e9f</span> abr/2026: 31 certificados na plataforma DIO</span>
+    <span class="l"><span class="hash">0a1b2c3</span> <span class="c">(root)</span> fev/2026: bootcamp “Jornada para o Futuro” na DIO</span>
+  </div>
+  <span class="tab" style="margin-top:28px">certificados.json</span>
+  <div class="code">
+    <span class="l"><span class="c">// concluídos na DIO em 2026</span></span>
+    <span class="l">{ <span class="s">"total"</span>: <span class="n">31</span>, <span class="s">"projetos"</span>: <span class="n">7</span>, <span class="s">"modulos"</span>: <span class="n">6</span>, <span class="s">"cursos"</span>: <span class="n">18</span> }</span>
+  </div>
+  <ul class="certs" id="certs"></ul>
+</section>
+
+<section id="contato">
+  <h2 class="sec">Contato</h2>
+  <span class="tab">contato.md</span>
+  <div class="code">
+    <span class="l"><span class="k">#</span> Me conta sua ideia</span>
+    <span class="l"> </span>
+    <span class="l">Pode ser um site, uma loja, um sistema ou algo que ainda está no rascunho.</span>
+    <span class="l">Eu ajudo a colocar no ar.</span>
+    <span class="l"> </span>
+    <span class="l">- whatsapp: <span class="s">+55 61 99236-0381</span></span>
+    <span class="l">- github: <span class="s">Ericferdev</span></span>
+  </div>
+  <div class="btns"><a class="btn p" href="https://wa.me/5561992360381?text=Oi%2C%20Eric!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar." target="_blank" rel="noopener">chamar no WhatsApp</a><a class="btn" href="https://github.com/Ericferdev" target="_blank" rel="noopener">ver o GitHub</a></div>
+  <footer>© 2026 Eric Fernando · <a href="https://prospect-site-tan.vercel.app" target="_blank" rel="noopener">Prospect</a> · <a href="#topo">voltar ao topo</a></footer>
+</section>
+</main>
+</div>
+<script src="js/main.js" defer></script>
+</body>
+</html>
+
